@@ -4,7 +4,7 @@
 
 | **[小紫智驾](https://github.com/Macchiato-7782/rk3568-fpga-adas)** | **[双屏共享终端](https://github.com/Macchiato-7782/AX7010_Shared_Console)** | **[三色墨水屏日历](https://github.com/Macchiato-7782/InkCalendar)** |
 |:---:|:---:|:---:|
-| [<img src="https://raw.githubusercontent.com/Macchiato-7782/rk3568-fpga-adas/main/docs/images/banner.png" width="280" alt="小紫智驾">](https://github.com/Macchiato-7782/rk3568-fpga-adas) | [<img src="https://raw.githubusercontent.com/Macchiato-7782/AX7010_Shared_Console/main/docs/images/hardware-setup.jpg" width="280" alt="双屏共享终端">](https://github.com/Macchiato-7782/AX7010_Shared_Console) | [<img src="https://raw.githubusercontent.com/Macchiato-7782/InkCalendar/main/docs/images/calendar.png" width="280" alt="三色墨水屏日历">](https://github.com/Macchiato-7782/InkCalendar) |
+| [<img src="https://raw.githubusercontent.com/Macchiato-7782/rk3568-fpga-adas/main/docs/images/demo-chassis.jpg" width="280" alt="小紫智驾">](https://github.com/Macchiato-7782/rk3568-fpga-adas) | [<img src="https://raw.githubusercontent.com/Macchiato-7782/AX7010_Shared_Console/main/docs/images/hardware-setup.jpg" width="280" alt="双屏共享终端">](https://github.com/Macchiato-7782/AX7010_Shared_Console) | [<img src="https://raw.githubusercontent.com/Macchiato-7782/InkCalendar/main/docs/images/calendar.png" width="280" alt="三色墨水屏日历">](https://github.com/Macchiato-7782/InkCalendar) |
 | RK3568 · PG2L100H | AX7010 · Zynq | ESP32-S3 · E-paper |
 
 [RK3568 + FPGA](#k3568)　·　[AX7010](#ax7010)　·　[STM32](#stm32)　·　[51 单片机](#mcu51)　·　[ESP32-S3](#esp32)　·　[模拟电路与电源](#analog)　·　[计算机视觉与本地 AI](#ai)　·　[网页与可视化](#web)
@@ -15,7 +15,7 @@
 
 | 项目 | 内容 |
 |:---|:---|
-| [小紫智驾](https://github.com/Macchiato-7782/rk3568-fpga-adas) | PG2L100H 处理多路视频，RK3568 运行感知与座舱，MSPM0 控制沙盘小车。 [演示视频](https://github.com/Macchiato-7782/rk3568-fpga-adas/releases/download/v1.0.0/demo.mp4) · [模型](https://github.com/Macchiato-7782/rk3568-fpga-adas/releases/tag/v1.0.0) |
+| [小紫智驾](https://github.com/Macchiato-7782/rk3568-fpga-adas) | 第九届（2026）全国大学生嵌入式芯片与系统设计竞赛 FPGA 创新设计赛道 · 紫光同创赛题 3。多路感知、3D 座舱与车身灯带联动。 [演示视频](https://github.com/Macchiato-7782/rk3568-fpga-adas/releases/download/v1.0.0/demo.mp4) · [模型](https://github.com/Macchiato-7782/rk3568-fpga-adas/releases/tag/v1.0.0) |
 
 <a id="ax7010"></a>
 
